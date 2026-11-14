@@ -1,0 +1,23 @@
+#!name=Apple Intelligence & Relay
+#!desc=Apple Intelligence 与 iCloud Private Relay 相关域名走美国节点（San Jose），解决开启台区后 GPT/Apple Intelligence 提示无法使用的问题。只负责分流：决定哪些域名走代理，节点由 San Jose 策略组自动选择。
+
+[Rule]
+DOMAIN,guzzoni.apple.com,"San Jose"
+DOMAIN-SUFFIX,smoot.apple.com,"San Jose"
+DOMAIN,api-siri-prod.apple.com,"San Jose"
+DOMAIN,seed.siri.apple.com,"San Jose"
+DOMAIN,apple-relay.apple.com,"San Jose"
+DOMAIN,apple-relay.cloudflare.com,"San Jose"
+DOMAIN,apple-relay.fastly-edge.com,"San Jose"
+DOMAIN,cp4.cloudflare.com,"San Jose"
+DOMAIN,apple-relay.mask.apple-dns.net,"San Jose"
+DOMAIN,mask-api.icloud.com,"San Jose"
+DOMAIN,mask-api.fe2.apple-dns.net,"San Jose"
+DOMAIN,apple-relay.akamaized.net,"San Jose"
+DOMAIN,apple-carry-relay.cloudflare.com,"San Jose"
+DOMAIN,gspe1-ssl.ls.apple.com,"San Jose"
+DOMAIN,gateway.icloud.com,"San Jose"
+DOMAIN,probe.icloud.com,"San Jose"
+DOMAIN,metrics.icloud.com,"San Jose"
+DOMAIN,wps.apple.com,"San Jose"
+DOMAIN,ls.apple.com,"San Jose"
