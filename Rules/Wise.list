@@ -1,0 +1,5 @@
+# NAME: Wise（Wise 汇款）
+# 说明：Wise 官网、App 与 API 相关域名
+# TOTAL: 2
+DOMAIN-SUFFIX,wise.com
+DOMAIN-SUFFIX,transferwise.com
