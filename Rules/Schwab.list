@@ -1,8 +1,10 @@
 # NAME: Schwab（嘉信理财）
 # 说明：Charles Schwab 官网、App 与 thinkorswim 相关域名
-# TOTAL: 6
+# TOTAL: 8
 DOMAIN-SUFFIX,schwab.com
 DOMAIN-SUFFIX,schwab.co.uk
+DOMAIN-SUFFIX,schwabapi.com
+DOMAIN-SUFFIX,schwabbank.com
 DOMAIN-SUFFIX,schwabcdn.com
 DOMAIN-SUFFIX,schwabfunds.com
 DOMAIN-SUFFIX,schwabplan.com
