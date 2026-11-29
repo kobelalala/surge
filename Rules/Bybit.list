@@ -1,0 +1,6 @@
+# NAME: Bybit（Bybit 交易所）
+# 说明：Bybit 官网、App 与 API 相关域名
+# TOTAL: 3
+DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybit.eu
+DOMAIN-SUFFIX,bybit.biz
