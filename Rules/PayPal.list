@@ -1,0 +1,8 @@
+# NAME: PayPal（PayPal 支付）
+# 说明：PayPal 官网、App 与静态资源域名，走英国节点
+# TOTAL: 5
+DOMAIN-SUFFIX,paypal.com
+DOMAIN-SUFFIX,paypalobjects.com
+DOMAIN-SUFFIX,paypal.me
+DOMAIN-KEYWORD,paypal
+USER-AGENT,PayPal*
